@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}/* Add styles here */
+
+:root{
+    font-size: 62.5%;
+}
+
+body{
+    background-color: oklch(30.2% 0.056 229.695);
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+#page{
+    max-width: 120rem;
+    margin-inline: auto;
+}
+
+header{
+padding-block: 2rem;
+}
+
+fieldset{
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+.informacoes-pessoais{
+    div {
+        margin-bottom: 2rem
+    }
+    input{
+        display: block;
+        margin-top: .2rem;
+        padding: 0.7rem 0.8rem;
+        border-radius: 0.9rem;
+        border: none;
+        color: oklch(20.8% 0.042 265.755);
+    }
+    input:focus{
+        outline: 2px solid oklch(12.9% 0.042 264.695);
+    }
+    input::placeholder {
+        color: oklch(44.6% 0.043 257.281);
+    }
+    input[type=file]{
+        color: #fff;
+    }
+
+
+}
+
+.gostos{
+    & > div{
+        margin-bottom: 1.5rem;
+    }
+    select{
+        padding: 1rem;
+        border-radius: 1.4rem;
+        border: none;
+        outline: none;
+    }
+    
+    & > div:nth-of-type(5){
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+
+        textarea{
+            max-width: 30rem;
+        }
+    }
+}
+
+button{
+    padding: 1rem;
+    width: 10rem;
+    background: oklch(39.8% 0.07 227.392);
+    border-radius: 1rem;
+    border: none;
+    color: #fff;
+    margin-bottom: 2rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover{
+    background: oklch(52% 0.105 223.128);
+    transition: background .3s;
+}
+
+@media(max-width: 760px){
+    body{
+        padding-inline: 1rem;
+    }
+}
+
+
+
+
+

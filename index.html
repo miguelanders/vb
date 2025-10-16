@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulários</title>
+  <link href='/style.css' rel='stylesheet'>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="page">
+ <header>
+  <h1>Formulários</h1>
+ </header>
+
+ <main>
+  <form>
+    <fieldset class="informacoes-pessoais">
+      <legend>Informações pessoais</legend>
+
+      <div>
+        <label for="nome">Nome completo:</label>
+        <input type="text" placeholder="Digite seu nome..." id="nome" required>
+      </div>
+
+      <div>
+        <label for="cpf">CPF:</label>
+        <input type="number" placeholder="Digite seu CPF..." id="cpf" required> 
+      </div>
+
+      <div>
+        <label for="email">E-mail:</label>
+        <input type="text" placeholder="Digite seu e-mail..." id="email" required>
+      </div>
+
+      <div>
+        <label for="senha">Senha</label>
+        <input type="password" placeholder="Digite sua senha..." id="senha" required 
+        maxlength="10" minlength="6">
+      </div>
+      <div>
+        <label for="foto">Foto de perfil</label>
+        <input type="file" id="foto" accept=".jpg .png .jpeg .svg" required>
+      </div>
+
+      <div>
+        <label for="nascimento">Data de nascimento</label>
+        <input type="date" id="nascimento" maxlength="2014-12-31" required>
+      </div>
+
+      <div>
+
+      </div>
+
+    
+
+
+    </fieldset>
+
+    <fieldset class="gostos">
+      <legend>Gostos pessoais / Tamanho da camiseta</legend>
+
+      <div>
+        <label for="color">Cor favortia</label>
+        <input type="color" id="color">
+      </div>
+
+      <div>
+        <h2>Estilos musicais favoritos</h2>
+
+      <div>
+        <input type="checkbox" id="Pop">
+        <label for="Pop">Pop</label>
+      </div>
+
+      <div>
+        <input type="checkbox" id="Gospel">
+        <label for="Gospel">Gospel</label>
+      </div>
+      <div>
+        <input type="checkbox" id="Funk">
+        <label for="Funk">Funk</label>
+      </div>
+      <div>
+        <input type="checkbox" id="sertanejo">
+        <label for="sertanejo">sertanejo</label>
+      </div>
+      <div>
+        <input type="checkbox" id="Trap">
+        <label for="Trap">Trap</label>
+      </div>
+      </div>
+
+      <div>
+        <h2>Qual é a sua preferência?</h2>
+
+        <div>
+          <input type="radio" id="doce" name="preferencia">
+          <label for="doce">Doce</label>
+        </div>
+        <div>
+          <input type="radio" id="Salgado" name="preferencia">
+          <label for="Salgado">Salgado</label>
+        </div>
+        <div>
+          <input type="radio" id="Ambos" name="preferencia">
+          <label for="Ambos">Ambos</label>
+        </div>
+      </div>
+<br>
+      <div>
+        <label for="tamanho">Tamanho da sua camiseta</label>
+        <select name="" id="tamanho">
+          <option disabled selected>Selecione...</option>
+        <option value="pp">PP</option>
+        <option value="p">P</option>
+        <option value="m">M</option>
+        <option value="g">G</option>
+        <option value="gg">GG</option>
+        <option value="exg">EXG</option></select>
+
+      </div>
+
+      <div>
+        <label for="resumo">Faça um resumo sobre você</label>
+        <br>
+        <textarea name="resumo id="resumo" cols="30" rows="10" spellcheck="true"
+        placeholder="Digite seu resumo..."></textarea>
+      </div>
+    </fieldset>
+
+    <button>Enviar</button>
+  </form>
+ </main>
+ </div>
+</body>
+</html>
+
+
+
+
